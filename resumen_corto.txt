@@ -1,0 +1,72 @@
+Lectura 2026-12-03T23:43 · carpeta 2026-12-03_2339 · club_sync None · TL 0 cartas
+LECTURA_EPOCH: 1796359389 · la edad la calcula quien lee (ahora menos este valor); si pasa de 3 h, no analizar y avisar
+Fodder piso (3.ª más barata): 84: 700, 85: 2100, 86: 4000, 87: 6000, 88: 11000, 89: 18000, 90: 26500 · ref: 84: -22.2%, 85: -19.2%, 86: -23.1%, 87: -16.7%, 88: -10.6%, 89: -5.3%, 90: -7.0%
+Fodder por día de la semana (media del piso): 85: lun 2.166, mar 2.933, mié 2.910, jue 2.657, vie 2.557, sáb 2.112, dom 2.100 | 86: lun 4.500, mar 5.900, mié 5.930, jue 5.492, vie 5.142, sáb 4.575, dom 4.540 | 87: lun 6.422, mar 8.122, mié 8.120, jue 7.685, vie 7.442, sáb 6.375, dom 6.360
+ALERTAS DEL SCRIPT (citar tal cual):
+- 🟢 FODDER BAJÓ 84: Anton (CB) a 700 (ref 900, -22%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 85: Cuthbert (CM) a 2.100 (ref 2.600, -19%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 86: Bruno Guimarães (CM) a 4.000 (ref 5.200, -23%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 87: Ona Batlle (RB) a 6.000 (ref 7.200, -17%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 88: Mapi León (CB) a 11.000 (ref 12.300, -11%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 📌 Andreia Jacinto 86 (CDM, UEFA Women's Champions League RTTK): 13.300 → 15.300 (+15%)
+- 📌 Diogo Travassos 85 (RB, UEFA Conference League RTTK): 12.500 → 14.500 (+16%)
+- 📌 Stoica 80 (ST, Team of the week): 15.800 → 14.000 (-11%)
+- 📌 Damiani 80 (ST, Team of the week): 13.300 → 15.800 (+19%)
+- 📌 Thauvin 84 (CAM, Team of the week): 14.300 → 12.500 (-13%)
+- 📌 Holse 80 (CM, Team of the week): 15.500 → 13.800 (-11%)
+- 📌 Reynolds 80 (RB, Team of the week): 14.500 → 16.000 (+10%)
+- 📌 Gómez 80 (CDM, Team of the week): 14.500 → 13.000 (-10%)
+- 📌 Sinayoko 80 (ST, Team of the week): 12.500 → 14.300 (+14%)
+- 📌 Arous 80 (CB, Team of the week): 16.800 → 15.000 (-11%)
+- 📌 Tel 80 (ST, Team of the week): 23.500 → 29.000 (+23%)
+- 📌 Berenguer 81 (LM, Team of the week): 15.000 → 16.500 (+10%)
+- 📌 Nusa 80 (LM, Team of the week): 14.500 → 16.500 (+14%)
+- 📌 Garner 86 (CDM, Ultimate Scream): 25.000 → 28.000 (+12%)
+Listado amplio: 1196 cartas leídas; candidatas 173, de ellas 151 dentro del precio máximo de confirmar (se muestran 40), de mayor a menor caída:
+- Milinković-Savić 85 (Team of the week, CM): 12.800 vs mediana 16.000 (-20%, margen neto 19%)
+- Ona Batlle 87 (Rare, RB): 6.000 vs mediana 7.500 (-20%, margen neto 19%)
+- Walsh 85 (Rare, CDM): 2.200 vs mediana 2.750 (-20%, margen neto 19%)
+- Hampton 87 (Rare, GK): 6.200 vs mediana 7.750 (-20%, margen neto 19%)
+- Pedri 90 (Rare, CDM): 31.300 vs mediana 39.050 (-20%, margen neto 18%)
+- Lavelle 87 (Rare, CAM): 6.100 vs mediana 7.600 (-20%, margen neto 18%)
+- Nmecha 86 (Team of the week, CDM): 12.300 vs mediana 15.300 (-20%, margen neto 18%)
+- Upamecano 89 (Destined for Glory, CB): 86.500 vs mediana 107.500 (-20%, margen neto 18%)
+- Kökçü 86 (Destined for Glory, CM): 11.800 vs mediana 14.650 (-20%, margen neto 18%)
+- Maignan 87 (Rare, GK): 6.400 vs mediana 7.950 (-20%, margen neto 18%)
+- Laimer 85 (Rare, CDM): 2.300 vs mediana 2.850 (-19%, margen neto 18%)
+- Evander 81 (Team of the week, CM): 12.300 vs mediana 15.250 (-19%, margen neto 18%)
+- Guðjohnsen 80 (Team of the week, ST): 12.300 vs mediana 15.250 (-19%, margen neto 18%)
+- Diakité 80 (Team of the week, ST): 12.300 vs mediana 15.250 (-19%, margen neto 18%)
+- Berger 87 (Rare, GK): 6.200 vs mediana 7.650 (-19%, margen neto 17%)
+- Hahn 80 (Team of the week, CDM): 13.300 vs mediana 16.400 (-19%, margen neto 17%)
+- Güler 84 (Team of the week, CAM): 12.500 vs mediana 15.400 (-19%, margen neto 17%)
+- Atubolu 81 (Team of the week, GK): 12.300 vs mediana 15.150 (-19%, margen neto 17%)
+- Headley 80 (Team of the week, LB): 12.500 vs mediana 15.400 (-19%, margen neto 17%)
+- Keukelaar 82 (Team of the week, LM): 12.300 vs mediana 15.150 (-19%, margen neto 17%)
+- Ueda 80 (Team of the week, ST): 13.000 vs mediana 16.000 (-19%, margen neto 17%)
+- Musiala 87 (Rare, CAM): 6.100 vs mediana 7.500 (-19%, margen neto 17%)
+- Saka 87 (Rare, RM): 6.100 vs mediana 7.500 (-19%, margen neto 17%)
+- Endler 85 (Rare, GK): 2.400 vs mediana 2.950 (-19%, margen neto 17%)
+- Bruno Guimarães 86 (Rare, CM): 4.400 vs mediana 5.400 (-18%, margen neto 17%)
+- Alisson 87 (Rare, GK): 7.200 vs mediana 8.800 (-18%, margen neto 16%)
+- Lewandowski 85 (Team of the week, ST): 13.000 vs mediana 15.900 (-18%, margen neto 16%)
+- Irene Paredes 87 (Rare, CB): 6.300 vs mediana 7.700 (-18%, margen neto 16%)
+- Mbangula 80 (Team of the week, LM): 13.000 vs mediana 15.900 (-18%, margen neto 16%)
+- Yıldırım 80 (Team of the week, ST): 12.300 vs mediana 15.000 (-18%, margen neto 16%)
+- Bremer 86 (Rare, CB): 4.800 vs mediana 5.850 (-18%, margen neto 16%)
+- Williamson 85 (Rare, CB): 2.300 vs mediana 2.800 (-18%, margen neto 16%)
+- Bussy 88 (Thunderstruck, LM): 15.500 vs mediana 18.800 (-18%, margen neto 15%)
+- Diani 87 (Rare, RM): 6.400 vs mediana 7.750 (-17%, margen neto 15%)
+- Kobel 87 (Rare, GK): 6.400 vs mediana 7.750 (-17%, margen neto 15%)
+- Vangsgaard 82 (Team of the week, ST): 12.800 vs mediana 15.500 (-17%, margen neto 15%)
+- Harder 87 (Rare, ST): 6.200 vs mediana 7.500 (-17%, margen neto 15%)
+- Guirassy 85 (Rare, ST): 2.200 vs mediana 2.650 (-17%, margen neto 14%)
+- Gómez 80 (Team of the week, CDM): 13.000 vs mediana 15.650 (-17%, margen neto 14%)
+- Emenike 86 (Hall of FUT: Unleashed, ST): 15.300 vs mediana 18.400 (-17%, margen neto 14%)
+Caída sostenida (4 lecturas bajando, no es trampa): Katoto 86 4.000 (-20%); Tonali 85 2.100 (-19%); Maddison 86 12.500 (-18%); Sabitzer 87 356.000 (-18%); Alisson 87 7.200 (-17%); Undav 85 2.000 (-17%); Gvardiol 85 2.100 (-16%); Bastoni 86 4.200 (-16%)
+Rebote (bajó ≥15% y se estabiliza): Thuram 89 1.700.000 (mín 1.600.000); Kelly 86 4.400 (mín 4.300); Ryerson 86 12.500 (mín 11.800); James 86 30.000 (mín 27.800); Lukaku 87 25.000 (mín 23.300); Gabri Veiga 85 13.300 (mín 12.500); Córdoba 87 299.000 (mín 290.000); Buffon 92 796.000 (mín 739.000)
+Más volátiles hoy: Aguerd 85 11.800 (68.3%); St. Juste 74 2.600 (65.6%); Thuram 87 17.500 (60.8%); Maddison 86 12.500 (57.3%); Gabi Nunes 77 2.300 (49.2%); Hato 78 3.000 (42.7%)
+Hora fodder: comprar 16, vender 12
+Promos nuevas 7 d: Thuram 87 -73%; Aguerd 85 -71%; Maddison 86 -70%; Hutchinson 86 -37%; Raphinha 90 -35%; Ovalle 86 -26%
+CONFIRMADAS EN LA PÁGINA DE LA CARTA (10:48; 0 de 120 candidatas, precio ≤ 150.000):
+(ninguna candidata dentro del precio máximo)

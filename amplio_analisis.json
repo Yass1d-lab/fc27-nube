@@ -1,0 +1,678 @@
+{
+ "fecha": "2026-12-03T23:48",
+ "volatilidad_top15": [
+  {
+   "n": "Aguerd",
+   "r": "85",
+   "t": "Team of the week",
+   "p": "CB",
+   "pc": 11800,
+   "volatilidad_pct": 68.3,
+   "mediana": 14000
+  },
+  {
+   "n": "St. Juste",
+   "r": "74",
+   "t": "Rare",
+   "p": "CB",
+   "pc": 2600,
+   "volatilidad_pct": 65.6,
+   "mediana": 2600
+  },
+  {
+   "n": "Thuram",
+   "r": "87",
+   "t": "Team of the week",
+   "p": "ST",
+   "pc": 17500,
+   "volatilidad_pct": 60.8,
+   "mediana": 26300
+  },
+  {
+   "n": "Maddison",
+   "r": "86",
+   "t": "Team of the week",
+   "p": "CAM",
+   "pc": 12500,
+   "volatilidad_pct": 57.3,
+   "mediana": 18000
+  },
+  {
+   "n": "Gabi Nunes",
+   "r": "77",
+   "t": "Rare",
+   "p": "ST",
+   "pc": 2300,
+   "volatilidad_pct": 49.2,
+   "mediana": 2150
+  },
+  {
+   "n": "Hato",
+   "r": "78",
+   "t": "Rare",
+   "p": "CDM",
+   "pc": 3000,
+   "volatilidad_pct": 42.7,
+   "mediana": 2400
+  },
+  {
+   "n": "Okou",
+   "r": "68",
+   "t": "Rare",
+   "p": "RM",
+   "pc": 9000,
+   "volatilidad_pct": 41.6,
+   "mediana": 7600
+  },
+  {
+   "n": "Rogers",
+   "r": "85",
+   "t": "Team of the week",
+   "p": "CM",
+   "pc": 25500,
+   "volatilidad_pct": 36.9,
+   "mediana": 16650
+  },
+  {
+   "n": "Lacroix",
+   "r": "82",
+   "t": "Rare",
+   "p": "CB",
+   "pc": 3600,
+   "volatilidad_pct": 30.1,
+   "mediana": 2850
+  },
+  {
+   "n": "Raphinha",
+   "r": "90",
+   "t": "Team of the week",
+   "p": "ST",
+   "pc": 1100000,
+   "volatilidad_pct": 28.6,
+   "mediana": 1200000
+  },
+  {
+   "n": "Rogers",
+   "r": "87",
+   "t": "Destined for Glory",
+   "p": "CM",
+   "pc": 116000,
+   "volatilidad_pct": 26.1,
+   "mediana": 84500
+  },
+  {
+   "n": "Blanc",
+   "r": "88",
+   "t": "Base Icon",
+   "p": "CB",
+   "pc": 191000,
+   "volatilidad_pct": 25.8,
+   "mediana": 213500
+  },
+  {
+   "n": "Del Piero",
+   "r": "90",
+   "t": "Base Icon",
+   "p": "CAM",
+   "pc": 747000,
+   "volatilidad_pct": 23.3,
+   "mediana": 409000
+  },
+  {
+   "n": "Kompany",
+   "r": "88",
+   "t": "Base Hero",
+   "p": "CB",
+   "pc": 187000,
+   "volatilidad_pct": 22.0,
+   "mediana": 196500
+  },
+  {
+   "n": "Rabiot",
+   "r": "85",
+   "t": "Rare",
+   "p": "CM",
+   "pc": 2100,
+   "volatilidad_pct": 20.3,
+   "mediana": 2850
+  }
+ ],
+ "caida_sostenida_top15": [
+  {
+   "n": "Katoto",
+   "r": "86",
+   "t": "Rare",
+   "p": "ST",
+   "pc": 4000,
+   "caida_4_lecturas_pct": 20.0
+  },
+  {
+   "n": "Tonali",
+   "r": "85",
+   "t": "Rare",
+   "p": "CDM",
+   "pc": 2100,
+   "caida_4_lecturas_pct": 19.2
+  },
+  {
+   "n": "Maddison",
+   "r": "86",
+   "t": "Team of the week",
+   "p": "CAM",
+   "pc": 12500,
+   "caida_4_lecturas_pct": 18.3
+  },
+  {
+   "n": "Sabitzer",
+   "r": "87",
+   "t": "Star Performer",
+   "p": "CDM",
+   "pc": 356000,
+   "caida_4_lecturas_pct": 18.2
+  },
+  {
+   "n": "Alisson",
+   "r": "87",
+   "t": "Rare",
+   "p": "GK",
+   "pc": 7200,
+   "caida_4_lecturas_pct": 17.2
+  },
+  {
+   "n": "Undav",
+   "r": "85",
+   "t": "Rare",
+   "p": "ST",
+   "pc": 2000,
+   "caida_4_lecturas_pct": 16.7
+  },
+  {
+   "n": "Gvardiol",
+   "r": "85",
+   "t": "Rare",
+   "p": "LB",
+   "pc": 2100,
+   "caida_4_lecturas_pct": 16.0
+  },
+  {
+   "n": "Bastoni",
+   "r": "86",
+   "t": "Rare",
+   "p": "CB",
+   "pc": 4200,
+   "caida_4_lecturas_pct": 16.0
+  },
+  {
+   "n": "Martínez",
+   "r": "87",
+   "t": "Rare",
+   "p": "ST",
+   "pc": 5900,
+   "caida_4_lecturas_pct": 15.7
+  },
+  {
+   "n": "Aguerd",
+   "r": "85",
+   "t": "Team of the week",
+   "p": "CB",
+   "pc": 11800,
+   "caida_4_lecturas_pct": 15.7
+  },
+  {
+   "n": "Kerr",
+   "r": "85",
+   "t": "Rare",
+   "p": "ST",
+   "pc": 2200,
+   "caida_4_lecturas_pct": 15.4
+  },
+  {
+   "n": "Rooney",
+   "r": "90",
+   "t": "Base Icon",
+   "p": "ST",
+   "pc": 606000,
+   "caida_4_lecturas_pct": 15.2
+  },
+  {
+   "n": "King",
+   "r": "85",
+   "t": "Future Stars",
+   "p": "CM",
+   "pc": 12300,
+   "caida_4_lecturas_pct": 15.2
+  },
+  {
+   "n": "Carnesecchi",
+   "r": "86",
+   "t": "Rare",
+   "p": "GK",
+   "pc": 4200,
+   "caida_4_lecturas_pct": 14.3
+  },
+  {
+   "n": "Caicedo",
+   "r": "86",
+   "t": "Rare",
+   "p": "CDM",
+   "pc": 4400,
+   "caida_4_lecturas_pct": 13.7
+  }
+ ],
+ "rebote_top15": [
+  {
+   "n": "Thuram",
+   "r": "89",
+   "t": "Base Icon",
+   "p": "RB",
+   "pc": 1700000,
+   "minimo": 1600000,
+   "maximo_previo": 2700000,
+   "lecturas_desde_minimo": 2
+  },
+  {
+   "n": "Kelly",
+   "r": "86",
+   "t": "Rare",
+   "p": "RM",
+   "pc": 4400,
+   "minimo": 4300,
+   "maximo_previo": 6100,
+   "lecturas_desde_minimo": 2
+  },
+  {
+   "n": "Ryerson",
+   "r": "86",
+   "t": "Ultimate Scream",
+   "p": "RB",
+   "pc": 12500,
+   "minimo": 11800,
+   "maximo_previo": 16500,
+   "lecturas_desde_minimo": 3
+  },
+  {
+   "n": "James",
+   "r": "86",
+   "t": "Team of the week",
+   "p": "LM",
+   "pc": 30000,
+   "minimo": 27800,
+   "maximo_previo": 38800,
+   "lecturas_desde_minimo": 2
+  },
+  {
+   "n": "Lukaku",
+   "r": "87",
+   "t": "UEFA Champions League RTTK",
+   "p": "ST",
+   "pc": 25000,
+   "minimo": 23300,
+   "maximo_previo": 31800,
+   "lecturas_desde_minimo": 2
+  },
+  {
+   "n": "Gabri Veiga",
+   "r": "85",
+   "t": "UEFA Champions League RTTK",
+   "p": "CM",
+   "pc": 13300,
+   "minimo": 12500,
+   "maximo_previo": 17000,
+   "lecturas_desde_minimo": 3
+  },
+  {
+   "n": "Córdoba",
+   "r": "87",
+   "t": "Base Hero",
+   "p": "CB",
+   "pc": 299000,
+   "minimo": 290000,
+   "maximo_previo": 389000,
+   "lecturas_desde_minimo": 3
+  },
+  {
+   "n": "Buffon",
+   "r": "92",
+   "t": "Base Icon",
+   "p": "GK",
+   "pc": 796000,
+   "minimo": 739000,
+   "maximo_previo": 975000,
+   "lecturas_desde_minimo": 5
+  },
+  {
+   "n": "Cantore",
+   "r": "83",
+   "t": "Team of the week",
+   "p": "ST",
+   "pc": 13500,
+   "minimo": 12800,
+   "maximo_previo": 16800,
+   "lecturas_desde_minimo": 4
+  },
+  {
+   "n": "Blanc",
+   "r": "90",
+   "t": "Thunderstruck ICON",
+   "p": "CDM",
+   "pc": 223000,
+   "minimo": 220000,
+   "maximo_previo": 285000,
+   "lecturas_desde_minimo": 2
+  },
+  {
+   "n": "Chiellini",
+   "r": "90",
+   "t": "Thunderstruck ICON",
+   "p": "CB",
+   "pc": 325000,
+   "minimo": 313000,
+   "maximo_previo": 402000,
+   "lecturas_desde_minimo": 4
+  },
+  {
+   "n": "Leroy Sané",
+   "r": "87",
+   "t": "Thunderstruck",
+   "p": "LM",
+   "pc": 13000,
+   "minimo": 12500,
+   "maximo_previo": 16000,
+   "lecturas_desde_minimo": 2
+  },
+  {
+   "n": "Álex Baena",
+   "r": "84",
+   "t": "Team of the week",
+   "p": "CAM",
+   "pc": 13800,
+   "minimo": 13300,
+   "maximo_previo": 17000,
+   "lecturas_desde_minimo": 4
+  },
+  {
+   "n": "Makaay",
+   "r": "87",
+   "t": "Base Hero",
+   "p": "ST",
+   "pc": 23000,
+   "minimo": 21300,
+   "maximo_previo": 26800,
+   "lecturas_desde_minimo": 2
+  },
+  {
+   "n": "Patoulidis",
+   "r": "80",
+   "t": "Team of the week",
+   "p": "RM",
+   "pc": 13800,
+   "minimo": 13000,
+   "maximo_previo": 16300,
+   "lecturas_desde_minimo": 4
+  }
+ ],
+ "por_rango_precio": [
+  {
+   "rango": "2.000-5.000",
+   "cartas": 85,
+   "volatilidad_media_pct": 11.8
+  },
+  {
+   "rango": "5.000-10.000",
+   "cartas": 33,
+   "volatilidad_media_pct": 8.0
+  },
+  {
+   "rango": "10.000-25.000",
+   "cartas": 373,
+   "volatilidad_media_pct": 6.7
+  },
+  {
+   "rango": "25.000-50.000",
+   "cartas": 70,
+   "volatilidad_media_pct": 7.5
+  },
+  {
+   "rango": "50.000-150.000",
+   "cartas": 104,
+   "volatilidad_media_pct": 6.1
+  }
+ ],
+ "mediana_fodder_por_media": {
+  "80": 650,
+  "81": 650,
+  "82": 700,
+  "83": 700,
+  "84": 900,
+  "85": 2300,
+  "86": 4400,
+  "87": 6400,
+  "88": 15300,
+  "89": 22800,
+  "90": 29500
+ },
+ "precios_raros_fodder": [],
+ "hora_precio_fodder": {
+  "lecturas_por_hora": {
+   "0": 3,
+   "10": 6,
+   "11": 3,
+   "12": 8,
+   "13": 3,
+   "14": 7,
+   "15": 3,
+   "16": 5,
+   "17": 5,
+   "18": 6,
+   "19": 1,
+   "20": 10,
+   "21": 3,
+   "22": 6,
+   "23": 5
+  },
+  "mejor_hora_comprar": 16,
+  "mejor_hora_vender": 12
+ },
+ "promos_nuevas_7d": [
+  {
+   "n": "Thuram",
+   "r": "87",
+   "t": "Team of the week",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 65000,
+   "pc": 17500,
+   "cambio_pct": -73.1
+  },
+  {
+   "n": "Aguerd",
+   "r": "85",
+   "t": "Team of the week",
+   "p": "CB",
+   "visto": "2026-12-02",
+   "primer_precio": 40800,
+   "pc": 11800,
+   "cambio_pct": -71.1
+  },
+  {
+   "n": "Maddison",
+   "r": "86",
+   "t": "Team of the week",
+   "p": "CAM",
+   "visto": "2026-12-02",
+   "primer_precio": 41300,
+   "pc": 12500,
+   "cambio_pct": -69.7
+  },
+  {
+   "n": "Hutchinson",
+   "r": "86",
+   "t": "Star Performer",
+   "p": "RM",
+   "visto": "2026-12-01",
+   "primer_precio": 37000,
+   "pc": 23300,
+   "cambio_pct": -37.0
+  },
+  {
+   "n": "Raphinha",
+   "r": "90",
+   "t": "Team of the week",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 1700000,
+   "pc": 1100000,
+   "cambio_pct": -35.3
+  },
+  {
+   "n": "Ovalle",
+   "r": "86",
+   "t": "Team of the week",
+   "p": "LM",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Sanchez",
+   "r": "86",
+   "t": "Team of the week",
+   "p": "LM",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Nkounkou",
+   "r": "82",
+   "t": "Team of the week",
+   "p": "LB",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Longstaff",
+   "r": "82",
+   "t": "Team of the week",
+   "p": "CDM",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Brekalo",
+   "r": "82",
+   "t": "Team of the week",
+   "p": "CAM",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Sima",
+   "r": "82",
+   "t": "Team of the week",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Ángel Pérez",
+   "r": "82",
+   "t": "Team of the week",
+   "p": "RB",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Jordi Sánchez",
+   "r": "82",
+   "t": "Team of the week",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Mbock",
+   "r": "85",
+   "t": "Team of the week",
+   "p": "CB",
+   "visto": "2026-12-02",
+   "primer_precio": 16000,
+   "pc": 11800,
+   "cambio_pct": -26.2
+  },
+  {
+   "n": "Diogo Jota",
+   "r": "86",
+   "t": "Base Hero",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 995000,
+   "pc": 736000,
+   "cambio_pct": -26.0
+  },
+  {
+   "n": "Isak",
+   "r": "89",
+   "t": "Star Performer",
+   "p": "ST",
+   "visto": "2026-12-01",
+   "primer_precio": 339000,
+   "pc": 252000,
+   "cambio_pct": -25.7
+  },
+  {
+   "n": "Gabri Veiga",
+   "r": "83",
+   "t": "Team of the week",
+   "p": "CM",
+   "visto": "2026-12-02",
+   "primer_precio": 15800,
+   "pc": 11800,
+   "cambio_pct": -25.3
+  },
+  {
+   "n": "Nico Paz",
+   "r": "86",
+   "t": "Team of the week",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 15800,
+   "pc": 11800,
+   "cambio_pct": -25.3
+  },
+  {
+   "n": "Ouattara",
+   "r": "83",
+   "t": "Team of the week",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 15800,
+   "pc": 11800,
+   "cambio_pct": -25.3
+  },
+  {
+   "n": "Marino",
+   "r": "82",
+   "t": "Team of the week",
+   "p": "ST",
+   "visto": "2026-12-02",
+   "primer_precio": 15800,
+   "pc": 11800,
+   "cambio_pct": -25.3
+  }
+ ]
+}
