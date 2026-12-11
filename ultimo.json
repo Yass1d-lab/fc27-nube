@@ -1,0 +1,2854 @@
+{
+ "fecha": "2026-12-10T23:46",
+ "plataforma": "PC",
+ "fuente": "script local (FUT.GG)",
+ "carpeta": "2026-12-10_2343",
+ "fodder": {
+  "84": [
+   {
+    "n": "Gwinn",
+    "p": "RB",
+    "pc": 700
+   },
+   {
+    "n": "Catley",
+    "p": "CB",
+    "pc": 700
+   },
+   {
+    "n": "Ferran Torres",
+    "p": "ST",
+    "pc": 700
+   },
+   {
+    "n": "James",
+    "p": "CDM",
+    "pc": 700
+   },
+   {
+    "n": "Cristiano Ronaldo",
+    "p": "ST",
+    "pc": 700
+   }
+  ],
+  "85": [
+   {
+    "n": "Ekitiké",
+    "p": "ST",
+    "pc": 1000
+   },
+   {
+    "n": "Guéhi",
+    "p": "CB",
+    "pc": 1200
+   },
+   {
+    "n": "Rabiot",
+    "p": "CDM",
+    "pc": 1400
+   },
+   {
+    "n": "Dali",
+    "p": "CM",
+    "pc": 1500
+   },
+   {
+    "n": "Fermín",
+    "p": "CM",
+    "pc": 1600
+   }
+  ],
+  "86": [
+   {
+    "n": "Fabián Ruiz",
+    "p": "CM",
+    "pc": 3000
+   },
+   {
+    "n": "Carnesecchi",
+    "p": "GK",
+    "pc": 3000
+   },
+   {
+    "n": "McTominay",
+    "p": "CM",
+    "pc": 3000
+   },
+   {
+    "n": "Fernández",
+    "p": "CM",
+    "pc": 3000
+   },
+   {
+    "n": "Weir",
+    "p": "CAM",
+    "pc": 3100
+   }
+  ],
+  "87": [
+   {
+    "n": "Barella",
+    "p": "CM",
+    "pc": 4400
+   },
+   {
+    "n": "Saka",
+    "p": "RM",
+    "pc": 4500
+   },
+   {
+    "n": "Marquinhos",
+    "p": "CB",
+    "pc": 4700
+   },
+   {
+    "n": "Musiala",
+    "p": "CAM",
+    "pc": 4800
+   },
+   {
+    "n": "Schlotterbeck",
+    "p": "CB",
+    "pc": 4800
+   }
+  ],
+  "88": [
+   {
+    "n": "Banda",
+    "p": "ST",
+    "pc": 8300
+   },
+   {
+    "n": "Bühl",
+    "p": "LM",
+    "pc": 8400
+   },
+   {
+    "n": "Hasegawa",
+    "p": "CDM",
+    "pc": 8400
+   },
+   {
+    "n": "Kimmich",
+    "p": "CDM",
+    "pc": 8500
+   },
+   {
+    "n": "Díaz",
+    "p": "ST",
+    "pc": 8500
+   }
+  ],
+  "89": [
+   {
+    "n": "Kvaratskhelia",
+    "p": "LM",
+    "pc": 11300
+   },
+   {
+    "n": "Chawinga",
+    "p": "LM",
+    "pc": 13800
+   },
+   {
+    "n": "Messi",
+    "p": "ST",
+    "pc": 14300
+   },
+   {
+    "n": "Gabriel",
+    "p": "CB",
+    "pc": 14800
+   },
+   {
+    "n": "Mariona",
+    "p": "CM",
+    "pc": 15000
+   }
+  ],
+  "90": [
+   {
+    "n": "Aitana Bonmatí",
+    "p": "CM",
+    "pc": 21800
+   },
+   {
+    "n": "Shaw",
+    "p": "ST",
+    "pc": 21800
+   },
+   {
+    "n": "Kane",
+    "p": "ST",
+    "pc": 22000
+   },
+   {
+    "n": "Vitinha",
+    "p": "CM",
+    "pc": 22000
+   },
+   {
+    "n": "Olise",
+    "p": "CAM",
+    "pc": 22500
+   }
+  ]
+ },
+ "cartas": [
+  {
+   "k": "fb-FutureStars2-27-50600784",
+   "n": "Mainoo",
+   "p": "CDM",
+   "r": 89,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 345000,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50415142",
+   "n": "Rayan",
+   "p": "ST",
+   "r": 90,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 746000,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50604626",
+   "n": "Hato",
+   "p": "CB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 31500,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50597687",
+   "n": "Pubill",
+   "p": "CB",
+   "r": 89,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 496000,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50605774",
+   "n": "Brunner",
+   "p": "ST",
+   "r": 88,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 39800,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50601349",
+   "n": "Brown",
+   "p": "LB",
+   "r": 87,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 130000,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50606461",
+   "n": "Thompson",
+   "p": "RB",
+   "r": 87,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 34000,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50592947",
+   "n": "Scott",
+   "p": "CM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 40500,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-84165253",
+   "n": "Mastantuono",
+   "p": "CAM",
+   "r": 88,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 59500,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50407181",
+   "n": "Alajbegović",
+   "p": "ST",
+   "r": 86,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 15000,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50598543",
+   "n": "Tresoldi",
+   "p": "ST",
+   "r": 86,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 13500,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50610428",
+   "n": "Jeltsch",
+   "p": "CB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 12000,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50408698",
+   "n": "Kanjinga",
+   "p": "ST",
+   "r": 85,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 14800,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50412322",
+   "n": "Dro Fernández",
+   "p": "CM",
+   "r": 85,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 13800,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-FutureStars2-27-50406911",
+   "n": "Peio Canales",
+   "p": "CM",
+   "r": 85,
+   "t": "Promo",
+   "g": "Future Stars2",
+   "pc": 12500,
+   "version": "Future Stars"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50563091",
+   "n": "Dembélé",
+   "p": "ST",
+   "r": 91,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 3400000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50583502",
+   "n": "Pedri",
+   "p": "CM",
+   "r": 91,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 2500000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50609867",
+   "n": "Chawinga",
+   "p": "ST",
+   "r": 89,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 769000,
+   "version": "UEFA Women's Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50586451",
+   "n": "Lammens",
+   "p": "GK",
+   "r": 86,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 95000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50577478",
+   "n": "Hasegawa",
+   "p": "CDM",
+   "r": 89,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 50000,
+   "version": "UEFA Women's Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50557809",
+   "n": "Marcos Llorente",
+   "p": "RB",
+   "r": 88,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 305000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50573315",
+   "n": "Aitana Bonmatí",
+   "p": "CM",
+   "r": 90,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 515000,
+   "version": "UEFA Women's Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-117692883",
+   "n": "Bellingham",
+   "p": "ST",
+   "r": 91,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 1800000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50577752",
+   "n": "Gravenberch",
+   "p": "CDM",
+   "r": 88,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 120000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-134458812",
+   "n": "Díaz",
+   "p": "ST",
+   "r": 90,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 473000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50524153",
+   "n": "Lukaku",
+   "p": "ST",
+   "r": 87,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 24300,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-67350585",
+   "n": "Rafael Leão",
+   "p": "ST",
+   "r": 87,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 70000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50564404",
+   "n": "Tomori",
+   "p": "CB",
+   "r": 86,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 104000,
+   "version": "UEFA Europa League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50565310",
+   "n": "Karchaoui",
+   "p": "CDM",
+   "r": 88,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 183000,
+   "version": "UEFA Women's Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50593491",
+   "n": "Andreia Jacinto",
+   "p": "CDM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 14300,
+   "version": "UEFA Women's Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50578068",
+   "n": "Doku",
+   "p": "LM",
+   "r": 87,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 135000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-67346247",
+   "n": "Bastoni",
+   "p": "CB",
+   "r": 88,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 112000,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50606786",
+   "n": "Camara",
+   "p": "CDM",
+   "r": 85,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 14000,
+   "version": "UEFA Conference League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50611417",
+   "n": "Diogo Travassos",
+   "p": "LB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 20500,
+   "version": "UEFA Conference League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50592698",
+   "n": "Francisco Conceição",
+   "p": "ST",
+   "r": 87,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 57500,
+   "version": "UEFA Europa League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50597343",
+   "n": "Soulé",
+   "p": "ST",
+   "r": 85,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 19800,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50583127",
+   "n": "De Cuyper",
+   "p": "LB",
+   "r": 86,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 38000,
+   "version": "UEFA Conference League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50590377",
+   "n": "Gabri Veiga",
+   "p": "CM",
+   "r": 85,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 14800,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50573144",
+   "n": "Weah",
+   "p": "RB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 19500,
+   "version": "UEFA Europa League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50605114",
+   "n": "Thompson",
+   "p": "LM",
+   "r": 87,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 41000,
+   "version": "UEFA Women's Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50607066",
+   "n": "Taha",
+   "p": "ST",
+   "r": 85,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 13000,
+   "version": "UEFA Conference League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50596584",
+   "n": "Reuteler",
+   "p": "CM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 30000,
+   "version": "UEFA Women's Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50558884",
+   "n": "Zambo Anguissa",
+   "p": "CM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 14300,
+   "version": "UEFA Champions League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50592052",
+   "n": "Romero",
+   "p": "CB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 23500,
+   "version": "UEFA Conference League RTTK"
+  },
+  {
+   "k": "fb-RoadToTheKnockout1-27-50539510",
+   "n": "Ginter",
+   "p": "CB",
+   "r": 86,
+   "t": "Promo",
+   "g": "Road To The Knockout1",
+   "pc": 13500,
+   "version": "UEFA Conference League RTTK"
+  },
+  {
+   "k": "fb-TOTW1-27-67374762",
+   "n": "Dumornay",
+   "p": "ST",
+   "r": 89,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 1200000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67377753",
+   "n": "Álvaro Carreras",
+   "p": "CB",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 420000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67386507",
+   "n": "Lamine Yamal",
+   "p": "RM",
+   "r": 91,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 406000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67336957",
+   "n": "Thuram",
+   "p": "ST",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 11800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67355727",
+   "n": "Nmecha",
+   "p": "CDM",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 13800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67329765",
+   "n": "David Raya",
+   "p": "GK",
+   "r": 89,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 37500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67302212",
+   "n": "Shaqiri",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 37500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67376394",
+   "n": "Brugts",
+   "p": "LB",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 42300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67356819",
+   "n": "Stoica",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 18500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67373922",
+   "n": "Memeti",
+   "p": "LM",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 15000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67379423",
+   "n": "Tiago Santos",
+   "p": "RB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 15300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67349089",
+   "n": "Safonov",
+   "p": "GK",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 17800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67382428",
+   "n": "Orban",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 16000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67371770",
+   "n": "Engelhardt",
+   "p": "CDM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 18500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-84137646",
+   "n": "Gabriel Martinelli",
+   "p": "LM",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 17000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67336110",
+   "n": "Bronze",
+   "p": "CB",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 12500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67388405",
+   "n": "Koné-Doherty",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 13000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67383910",
+   "n": "Damiani",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67376538",
+   "n": "Amanda Gutierres",
+   "p": "ST",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 14500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67388037",
+   "n": "Mastantuono",
+   "p": "CAM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 14300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67363653",
+   "n": "Mijnans",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 14800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67354218",
+   "n": "Paradela",
+   "p": "CAM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 22300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW1-27-67308779",
+   "n": "Dunk",
+   "p": "CB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 1",
+   "pc": 16000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-84138225",
+   "n": "Nuno Mendes",
+   "p": "LB",
+   "r": 90,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 816000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50587727",
+   "n": "Caicedo",
+   "p": "CDM",
+   "r": 87,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 29500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50546645",
+   "n": "Correa",
+   "p": "ST",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50596080",
+   "n": "Abde",
+   "p": "LM",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 15300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50540567",
+   "n": "Gauld",
+   "p": "ST",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-67373811",
+   "n": "Anyomi",
+   "p": "ST",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 15300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-84098278",
+   "n": "Bruno Fernandes",
+   "p": "CAM",
+   "r": 90,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 126000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-67343100",
+   "n": "Schick",
+   "p": "ST",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50579181",
+   "n": "Boyer",
+   "p": "LB",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50570915",
+   "n": "Pululu",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50570229",
+   "n": "Vargas",
+   "p": "LM",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50553489",
+   "n": "Armstrong",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50560836",
+   "n": "Pavlidis",
+   "p": "ST",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50570151",
+   "n": "Weinkauf",
+   "p": "GK",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50589188",
+   "n": "Knauff",
+   "p": "RB",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-67377666",
+   "n": "Miretti",
+   "p": "CM",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50603146",
+   "n": "Lemmens",
+   "p": "CB",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50402063",
+   "n": "Lepaul",
+   "p": "ST",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50589564",
+   "n": "Schroers",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50521556",
+   "n": "Skorupski",
+   "p": "GK",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50596894",
+   "n": "Spence",
+   "p": "CDM",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50403985",
+   "n": "Gustavo Varela",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW13-27-50545296",
+   "n": "Højbjerg",
+   "p": "CDM",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 13",
+   "pc": 11300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50568937",
+   "n": "Patri Guijarro",
+   "p": "CM",
+   "r": 89,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 282000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50572365",
+   "n": "Beerensteyn",
+   "p": "ST",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 44000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50590628",
+   "n": "Russo",
+   "p": "ST",
+   "r": 89,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 19800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-67341275",
+   "n": "Nkunku",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 16500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50536618",
+   "n": "Thauvin",
+   "p": "ST",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 14000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50544661",
+   "n": "Acheampong",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 16300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50595905",
+   "n": "Noslin",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 16800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50529429",
+   "n": "Isco",
+   "p": "CAM",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 15300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50608900",
+   "n": "Dahl",
+   "p": "LB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 25500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50589605",
+   "n": "Rente",
+   "p": "CB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-67330561",
+   "n": "Watkins",
+   "p": "ST",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50609133",
+   "n": "Chérif",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 18000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50571688",
+   "n": "Holse",
+   "p": "CAM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 14000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-67363107",
+   "n": "Anderson",
+   "p": "CDM",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 16300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50596668",
+   "n": "Kössler",
+   "p": "ST",
+   "r": 81,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 12800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50600351",
+   "n": "Cambiaghi",
+   "p": "CAM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 13000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50605487",
+   "n": "Charles",
+   "p": "GK",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 15800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50564136",
+   "n": "Romero",
+   "p": "CB",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 14500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50569878",
+   "n": "Campaz",
+   "p": "CAM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 22000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50515359",
+   "n": "Henderson",
+   "p": "CM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 25800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50562620",
+   "n": "Ba Loua",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 12000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50418277",
+   "n": "André Henrique",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 12000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW5-27-50574555",
+   "n": "Reynolds",
+   "p": "RB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 5",
+   "pc": 14800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-67349948",
+   "n": "Díaz",
+   "p": "ST",
+   "r": 89,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 21500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50596897",
+   "n": "James",
+   "p": "ST",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 33300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50526413",
+   "n": "Griezmann",
+   "p": "ST",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 17000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-67186876",
+   "n": "Diomande",
+   "p": "LM",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 228000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50556019",
+   "n": "Bowen",
+   "p": "ST",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 15000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50570264",
+   "n": "Pedro Neto",
+   "p": "LM",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 131000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50561790",
+   "n": "Oyarzabal",
+   "p": "ST",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 14500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50590753",
+   "n": "Pablo Rodríguez",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 17300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50610675",
+   "n": "Javi Rodríguez",
+   "p": "CB",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 16300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-84161109",
+   "n": "Maza",
+   "p": "CAM",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 16500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50558003",
+   "n": "Bremer",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 14800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50575294",
+   "n": "Nygren",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 17000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50603848",
+   "n": "Cecilia Marcos",
+   "p": "LB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 14500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50600830",
+   "n": "Raimondo",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 14300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50555158",
+   "n": "Mendy",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-67360034",
+   "n": "Sinayoko",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 13300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-67386042",
+   "n": "Diakité",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 12800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50589132",
+   "n": "Oosting",
+   "p": "CM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 15800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50597771",
+   "n": "Provstgaard",
+   "p": "CB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 22300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50569584",
+   "n": "Dønnum",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 15800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50413058",
+   "n": "Arous",
+   "p": "CB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 16800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50600926",
+   "n": "Gómez",
+   "p": "CM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 15800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW6-27-50600919",
+   "n": "Stanković",
+   "p": "GK",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 6",
+   "pc": 18300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-84117827",
+   "n": "Mbappé",
+   "p": "ST",
+   "r": 92,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 4099999,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50575052",
+   "n": "Stanway",
+   "p": "CDM",
+   "r": 87,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 31500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50580470",
+   "n": "Bühl",
+   "p": "LM",
+   "r": 89,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 18000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50548002",
+   "n": "Kramarić",
+   "p": "ST",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 17300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50563941",
+   "n": "Osimhen",
+   "p": "ST",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50564228",
+   "n": "Gabriel",
+   "p": "CB",
+   "r": 90,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 83500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50555496",
+   "n": "Milinković-Savić",
+   "p": "ST",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50514142",
+   "n": "Muslera",
+   "p": "GK",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 13000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50412102",
+   "n": "Mohya",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 17000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50600069",
+   "n": "Tel",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 27500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50611505",
+   "n": "Kone",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50603189",
+   "n": "Vanat",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 12800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-67368061",
+   "n": "Jackson",
+   "p": "ST",
+   "r": 81,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 17000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-67351699",
+   "n": "Balerdi",
+   "p": "CB",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 20500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50593126",
+   "n": "Douvikas",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 13500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50580140",
+   "n": "Hill",
+   "p": "CB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 16000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-67192374",
+   "n": "Lonebu",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 12000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50596532",
+   "n": "Dudek",
+   "p": "CB",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50604747",
+   "n": "Vangsgaard",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50567621",
+   "n": "Szymański",
+   "p": "CAM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50556849",
+   "n": "Berenguer",
+   "p": "CAM",
+   "r": 81,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50418776",
+   "n": "João Guilherme",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW7-27-50596879",
+   "n": "Flint",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 7",
+   "pc": 14300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50598576",
+   "n": "Rodman",
+   "p": "LM",
+   "r": 88,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 16000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50540066",
+   "n": "Carrasco",
+   "p": "ST",
+   "r": 84,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50598882",
+   "n": "Kerolin Nicoli",
+   "p": "ST",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 12300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50562517",
+   "n": "Unai Simón",
+   "p": "GK",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 14300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50555337",
+   "n": "Weghorst",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 20500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50608827",
+   "n": "Fermín",
+   "p": "CAM",
+   "r": 86,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 16000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50600296",
+   "n": "Altunkulak",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 15300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-84146327",
+   "n": "Rogers",
+   "p": "CM",
+   "r": 85,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 21300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50557157",
+   "n": "Collins",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50567119",
+   "n": "Nowak",
+   "p": "ST",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 15300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50601687",
+   "n": "Diego Moreira",
+   "p": "LM",
+   "r": 81,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 20500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50589048",
+   "n": "Ayari",
+   "p": "CM",
+   "r": 81,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 18300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50595025",
+   "n": "Abada",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 17300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-67371727",
+   "n": "Nusa",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 18300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50604371",
+   "n": "Di Lollo",
+   "p": "CB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 47000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50570548",
+   "n": "Demirović",
+   "p": "ST",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 17500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50575712",
+   "n": "Pelova",
+   "p": "CM",
+   "r": 82,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 14000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50590556",
+   "n": "van Hecke",
+   "p": "CB",
+   "r": 83,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 26000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50585362",
+   "n": "Ballet",
+   "p": "LB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 15500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50561288",
+   "n": "Pedersen",
+   "p": "LB",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 17300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50401665",
+   "n": "Yassine",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 20800,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-50584577",
+   "n": "Borja Sainz",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 15000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-TOTW8-27-67183430",
+   "n": "Mbangula",
+   "p": "LM",
+   "r": 80,
+   "t": "IF",
+   "g": "TOTW 8",
+   "pc": 14300,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-UltimateScream-27-100896715",
+   "n": "Raphinha",
+   "p": "ST",
+   "r": 90,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 4300000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-67129665",
+   "n": "Cristiano Ronaldo",
+   "p": "ST",
+   "r": 89,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 1900000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-83887281",
+   "n": "Zola",
+   "p": "ST",
+   "r": 89,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 984000,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream-27-50601052",
+   "n": "Salma Paralluelo",
+   "p": "ST",
+   "r": 88,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 955000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-83891820",
+   "n": "Stam",
+   "p": "CB",
+   "r": 88,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 1200000,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream-27-84067863",
+   "n": "Mandžukić",
+   "p": "ST",
+   "r": 87,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 290000,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream-27-84113342",
+   "n": "Scott",
+   "p": "CDM",
+   "r": 87,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 1500,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream-27-50589182",
+   "n": "Palmer",
+   "p": "CAM",
+   "r": 87,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 217000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50593786",
+   "n": "Lukeba",
+   "p": "CB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 18000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-67316992",
+   "n": "Çalhanoğlu",
+   "p": "CM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 16500,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50577998",
+   "n": "Le Fée",
+   "p": "CM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 550,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50551985",
+   "n": "Alonso",
+   "p": "CB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 14000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50568420",
+   "n": "Szoboszlai",
+   "p": "CM",
+   "r": 88,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 365000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-67180042",
+   "n": "El Mala",
+   "p": "ST",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 300,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-84105763",
+   "n": "Tolisso",
+   "p": "CM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 13300,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50599032",
+   "n": "Flint",
+   "p": "CB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 14000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-84129107",
+   "n": "Verón",
+   "p": "CM",
+   "r": 87,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 900,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream-27-50603487",
+   "n": "Vobian",
+   "p": "CAM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 13000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50541147",
+   "n": "Fabinho",
+   "p": "CB",
+   "r": 87,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 21800,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50533103",
+   "n": "Kondogbia",
+   "p": "CDM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 15000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50565158",
+   "n": "Chong",
+   "p": "CAM",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 12500,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream-27-50555715",
+   "n": "Tverskov",
+   "p": "CDM",
+   "r": 83,
+   "t": "Promo",
+   "g": "Ultimate Scream",
+   "pc": 50,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-84078052",
+   "n": "Ginola",
+   "p": "ST",
+   "r": 90,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 2800000,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50579283",
+   "n": "Kvaratskhelia",
+   "p": "ST",
+   "r": 89,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 865000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50489671",
+   "n": "Messi",
+   "p": "ST",
+   "r": 90,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 900000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50570701",
+   "n": "Valverde",
+   "p": "RB",
+   "r": 88,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 800000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-84112387",
+   "n": "Laudehr",
+   "p": "CM",
+   "r": 89,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 136000,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50568886",
+   "n": "McTominay",
+   "p": "CDM",
+   "r": 88,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 81500,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-67373561",
+   "n": "Amoura",
+   "p": "ST",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 12000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-100911123",
+   "n": "Olise",
+   "p": "CAM",
+   "r": 91,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 465000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-83906855",
+   "n": "Quaresma",
+   "p": "LM",
+   "r": 87,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 302000,
+   "version": "Ultimate Scream Hero"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50598032",
+   "n": "Jónsdóttir",
+   "p": "ST",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 12500,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50561539",
+   "n": "Ryerson",
+   "p": "LB",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 19000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50571891",
+   "n": "Matheus Cunha",
+   "p": "ST",
+   "r": 87,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 57000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50513106",
+   "n": "Perišić",
+   "p": "LW",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 13000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50600588",
+   "n": "Crnogorčević",
+   "p": "RB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 12000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50607435",
+   "n": "Laura Pérez",
+   "p": "ST",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 12500,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50575305",
+   "n": "Garner",
+   "p": "CDM",
+   "r": 86,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 43000,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-UltimateScream2-27-50582506",
+   "n": "Ciss",
+   "p": "CB",
+   "r": 85,
+   "t": "Promo",
+   "g": "Ultimate Scream2",
+   "pc": 13300,
+   "version": "Ultimate Scream"
+  },
+  {
+   "k": "fb-populares-27-134449175",
+   "n": "Malen",
+   "p": "ST",
+   "r": 87,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 34100,
+   "version": "POTM Serie A"
+  },
+  {
+   "k": "fb-populares-27-84091511",
+   "n": "Füllkrug",
+   "p": "ST",
+   "r": 86,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 11200,
+   "version": "POTM Bundesliga"
+  },
+  {
+   "k": "fb-populares-27-83886650",
+   "n": "Okocha",
+   "p": "ST",
+   "r": 89,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 1000,
+   "version": "PL Barclaysmen Hero"
+  },
+  {
+   "k": "fb-populares-27-50606946",
+   "n": "Pavlović",
+   "p": "CDM",
+   "r": 86,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 29400,
+   "version": "Star Performer"
+  },
+  {
+   "k": "fb-populares-27-83891551",
+   "n": "Lampard",
+   "p": "CM",
+   "r": 88,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 750,
+   "version": "PL Barclaysmen ICON"
+  },
+  {
+   "k": "fb-populares-27-67274103",
+   "n": "Nasri",
+   "p": "CAM",
+   "r": 89,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 1000,
+   "version": "PL Barclaysmen Hero"
+  },
+  {
+   "k": "fb-populares-27-50560350",
+   "n": "de Jong",
+   "p": "CM",
+   "r": 91,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 554000,
+   "version": "Thunderstruck"
+  },
+  {
+   "k": "fb-populares-27-83920159",
+   "n": "Cole",
+   "p": "LB",
+   "r": 87,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 750,
+   "version": "PL Barclaysmen ICON"
+  },
+  {
+   "k": "fb-populares-27-50408335",
+   "n": "Estêvão",
+   "p": "ST",
+   "r": 89,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 668000,
+   "version": "Thunderstruck"
+  },
+  {
+   "k": "fb-populares-27-67114603",
+   "n": "Kerimoğlu",
+   "p": "CDM",
+   "r": 87,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 750,
+   "version": "PL Barclaysmen Hero"
+  },
+  {
+   "k": "fb-populares-27-100872627",
+   "n": "Salah",
+   "p": "ST",
+   "r": 90,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 423000,
+   "version": "Thunderstruck"
+  },
+  {
+   "k": "fb-populares-27-67280697",
+   "n": "Sturridge",
+   "p": "ST",
+   "r": 89,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 383000,
+   "version": "PL Barclaysmen Hero"
+  },
+  {
+   "k": "fb-populares-27-268889",
+   "n": "Álvaro Carreras",
+   "p": "CB",
+   "r": 81,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 950,
+   "version": "Rare"
+  },
+  {
+   "k": "fb-populares-27-84138225",
+   "n": "Nuno Mendes",
+   "p": "LB",
+   "r": 90,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 824000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-populares-27-84154969",
+   "n": "Álvaro Carreras",
+   "p": "CB",
+   "r": 88,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 770000,
+   "version": "Thunderstruck"
+  },
+  {
+   "k": "fb-populares-27-67355954",
+   "n": "Fernández",
+   "p": "CM",
+   "r": 89,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 301000,
+   "version": "Thunderstruck"
+  },
+  {
+   "k": "fb-populares-27-50587727",
+   "n": "Caicedo",
+   "p": "CDM",
+   "r": 87,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 29500,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-populares-27-84098278",
+   "n": "Bruno Fernandes",
+   "p": "CAM",
+   "r": 90,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 127000,
+   "version": "Team of the week"
+  },
+  {
+   "k": "fb-populares-27-50577839",
+   "n": "Alvarez",
+   "p": "ST",
+   "r": 88,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 95800,
+   "version": "Thunderstruck"
+  },
+  {
+   "k": "fb-populares-27-83891499",
+   "n": "Owen",
+   "p": "ST",
+   "r": 88,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 750,
+   "version": "PL Barclaysmen ICON"
+  },
+  {
+   "k": "fb-populares-27-84071023",
+   "n": "Ramires",
+   "p": "CDM",
+   "r": 87,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 469000,
+   "version": "PL Barclaysmen Hero"
+  },
+  {
+   "k": "fb-populares-27-67159406",
+   "n": "Defoe",
+   "p": "ST",
+   "r": 88,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 97000,
+   "version": "PL Barclaysmen Hero"
+  },
+  {
+   "k": "fb-populares-27-231443",
+   "n": "Dembélé",
+   "p": "ST",
+   "r": 90,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 975000,
+   "version": "Rare"
+  },
+  {
+   "k": "fb-populares-27-83899823",
+   "n": "Gerrard",
+   "p": "CM",
+   "r": 91,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 376000,
+   "version": "PL Barclaysmen ICON"
+  },
+  {
+   "k": "fb-populares-27-231747",
+   "n": "Mbappé",
+   "p": "ST",
+   "r": 91,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 2200000,
+   "version": "Rare"
+  },
+  {
+   "k": "fb-populares-27-50559444",
+   "n": "Pulisic",
+   "p": "ST",
+   "r": 87,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 31000,
+   "version": "Thunderstruck"
+  },
+  {
+   "k": "fb-populares-27-83889702",
+   "n": "Ricardo Carvalho",
+   "p": "CB",
+   "r": 87,
+   "t": "Popular",
+   "g": "populares",
+   "pc": 750,
+   "version": "PL Barclaysmen Hero"
+  }
+ ],
+ "transfer_list": [],
+ "fodder_ref": {
+  "84": {
+   "ref": 700,
+   "min": 700,
+   "lecturas": 9,
+   "cambio_pct": 0.0,
+   "rara": false
+  },
+  "85": {
+   "ref": 1700,
+   "min": 1400,
+   "lecturas": 9,
+   "cambio_pct": -17.6,
+   "rara": false
+  },
+  "86": {
+   "ref": 3500,
+   "min": 3000,
+   "lecturas": 9,
+   "cambio_pct": -14.3,
+   "rara": false
+  },
+  "87": {
+   "ref": 4900,
+   "min": 4700,
+   "lecturas": 9,
+   "cambio_pct": -4.1,
+   "rara": false
+  },
+  "88": {
+   "ref": 8500,
+   "min": 8400,
+   "lecturas": 9,
+   "cambio_pct": -1.2,
+   "rara": false
+  },
+  "89": {
+   "ref": 15000,
+   "min": 14300,
+   "lecturas": 9,
+   "cambio_pct": -4.7,
+   "rara": false
+  },
+  "90": {
+   "ref": 22000,
+   "min": 22000,
+   "lecturas": 9,
+   "cambio_pct": 0.0,
+   "rara": false
+  }
+ },
+ "fodder_por_dia": {
+  "84": {
+   "lun": 794,
+   "mar": 896,
+   "mié": 916,
+   "jue": 850,
+   "vie": 800,
+   "sáb": 762,
+   "dom": 790
+  },
+  "85": {
+   "lun": 2166,
+   "mar": 2514,
+   "mié": 2560,
+   "jue": 2342,
+   "vie": 2557,
+   "sáb": 2112,
+   "dom": 2100
+  },
+  "86": {
+   "lun": 4500,
+   "mar": 5035,
+   "mié": 5186,
+   "jue": 4842,
+   "vie": 5142,
+   "sáb": 4575,
+   "dom": 4540
+  },
+  "87": {
+   "lun": 6422,
+   "mar": 7021,
+   "mié": 7166,
+   "jue": 6884,
+   "vie": 7442,
+   "sáb": 6375,
+   "dom": 6360
+  },
+  "88": {
+   "lun": 10500,
+   "mar": 11621,
+   "mié": 11906,
+   "jue": 11921,
+   "vie": 12571,
+   "sáb": 11212,
+   "dom": 10820
+  },
+  "89": {
+   "lun": 16411,
+   "mar": 18364,
+   "mié": 18920,
+   "jue": 19068,
+   "vie": 19171,
+   "sáb": 16950,
+   "dom": 16620
+  },
+  "90": {
+   "lun": 25766,
+   "mar": 27342,
+   "mié": 27866,
+   "jue": 27963,
+   "vie": 28814,
+   "sáb": 26837,
+   "dom": 26920
+  }
+ },
+ "fodder_fuente": {
+  "84": "FUT.GG",
+  "85": "FUT.GG",
+  "86": "FUT.GG",
+  "87": "FUT.GG",
+  "88": "FUT.GG",
+  "89": "FUT.GG",
+  "90": "FUT.GG",
+  "91": "FUT.GG (pocas)"
+ },
+ "club_sync": null,
+ "tl_leida": false,
+ "club": [],
+ "club_paginas_leidas": 0,
+ "raw_lineas": 333,
+ "tl_cartas": 0,
+ "alertas_script": [
+  "🟢 FODDER BAJÓ 85: Rabiot (CDM) a 1.400 (ref 1.700, -18%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.",
+  "🟢 FODDER BAJÓ 86: McTominay (CM) a 3.000 (ref 3.500, -14%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.",
+  "📌 Brunner 88 (ST, Future Stars): 36.000 → 39.800 (+11%)",
+  "📌 Kanjinga 85 (ST, Future Stars): 13.000 → 14.800 (+14%)",
+  "📌 Soulé 85 (ST, UEFA Champions League RTTK): 17.300 → 19.800 (+14%)",
+  "📌 Gabri Veiga 85 (CM, UEFA Champions League RTTK): 12.000 → 14.800 (+23%)",
+  "📌 Memeti 84 (LM, Team of the week): 13.000 → 15.000 (+15%)",
+  "📌 Damiani 80 (ST, Team of the week): 12.500 → 15.500 (+24%)",
+  "📌 Dunk 80 (CB, Team of the week): 13.500 → 16.000 (+19%)",
+  "📌 Nkunku 82 (ST, Team of the week): 15.000 → 16.500 (+10%)",
+  "📌 Acheampong 80 (ST, Team of the week): 14.500 → 16.300 (+12%)",
+  "📌 Isco 84 (CAM, Team of the week): 13.800 → 15.300 (+11%)",
+  "📌 Anderson 85 (CDM, Team of the week): 18.500 → 16.300 (-12%)",
+  "📌 Campaz 80 (CAM, Team of the week): 13.000 → 22.000 (+69%)",
+  "📌 Maza 82 (CAM, Team of the week): 18.500 → 16.500 (-11%)",
+  "📌 Cecilia Marcos 80 (LB, Team of the week): 12.800 → 14.500 (+13%)",
+  "📌 Diakité 80 (ST, Team of the week): 11.500 → 12.800 (+11%)",
+  "📌 Provstgaard 80 (CB, Team of the week): 20.000 → 22.300 (+12%)",
+  "📌 Dønnum 80 (LM, Team of the week): 14.300 → 15.800 (+10%)",
+  "📌 Mohya 80 (ST, Team of the week): 15.000 → 17.000 (+13%)",
+  "📌 Jackson 81 (ST, Team of the week): 13.500 → 17.000 (+26%)",
+  "📌 Dudek 83 (CB, Team of the week): 13.000 → 14.800 (+14%)",
+  "📌 Flint 80 (ST, Team of the week): 11.300 → 14.300 (+27%)",
+  "📌 Unai Simón 86 (GK, Team of the week): 13.000 → 14.300 (+10%)",
+  "📌 Fermín 86 (CAM, Team of the week): 14.500 → 16.000 (+10%)",
+  "📌 Di Lollo 80 (CB, Team of the week): 52.500 → 47.000 (-10%)",
+  "📌 Fabinho 87 (CB, Ultimate Scream): 24.300 → 21.800 (-10%)",
+  "📌 Crnogorčević 85 (RB, Ultimate Scream): 13.800 → 12.000 (-13%)"
+ ],
+ "fecha_epoch": 1796964416,
+ "resumen_diario": "📊 Resumen del día 10/12 (22:07)\nTransfer List: 0 cartas; 0 con precio pagado: pagaste 0, mercado 0, ganancia potencial 0 tras 5%.\nGanancia de hoy: sin dato (la actualiza la revisión de Claude).\nMeta 5M: sin dato de monedas (la actualiza la revisión de Claude)."
+}
