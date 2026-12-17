@@ -1,0 +1,78 @@
+Lectura 2026-12-17T10:44 · carpeta 2026-12-17_1041 · club_sync None · TL 0 cartas
+LECTURA_EPOCH: 1797522280 · la edad la calcula quien lee (ahora menos este valor); si pasa de 3 h, no analizar y avisar
+Fodder piso (3.ª más barata): 84: 700, 85: 2000, 86: 4800, 87: 6900, 88: 11800, 89: 18500, 90: 25000 · ref: 84: -30.0%, 85: -29.8%, 86: -19.3%, 87: -14.8%, 88: -10.9%, 89: -7.5%, 90: -6.2%
+Fodder por día de la semana (media del piso): 85: lun 2.166, mar 2.563, mié 2.630, jue 2.325, vie 2.557, sáb 2.112, dom 2.100 | 86: lun 4.500, mar 5.231, mié 5.355, jue 4.840, vie 5.142, sáb 4.575, dom 4.540 | 87: lun 6.422, mar 7.236, mié 7.390, jue 6.885, vie 7.442, sáb 6.375, dom 6.360
+ALERTAS DEL SCRIPT (citar tal cual):
+- 🟢 FODDER BAJÓ 84: Lewandowski (ST) a 700 (ref 1.000, -30%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 85: Carpenter (RB) a 2.000 (ref 2.850, -30%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 86: McCabe (LB) a 4.800 (ref 5.950, -19%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 87: Marquinhos (CB) a 6.900 (ref 8.100, -15%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 🟢 FODDER BAJÓ 88: João Neves (CM) a 11.800 (ref 13.250, -11%). Fuente FUT.GG (PC): confirma en el mercado antes de comprar.
+- 📌 Scott 86 (CM, Future Stars): 32.000 → 36.500 (+14%)
+- 📌 Mastantuono 88 (CAM, Future Stars): 49.800 → 55.500 (+11%)
+- 📌 Alajbegović 86 (ST, Future Stars): 17.000 → 15.000 (-12%)
+- 📌 Gravenberch 88 (CDM, UEFA Champions League RTTK): 90.500 → 101.000 (+12%)
+- 📌 Lukaku 87 (ST, UEFA Champions League RTTK): 21.300 → 25.000 (+17%)
+- 📌 Karchaoui 88 (CDM, UEFA Women's Champions League RTTK): 123.000 → 140.000 (+14%)
+- 📌 Rafael Leão 87 (ST, UEFA Champions League RTTK): 64.500 → 72.000 (+12%)
+- 📌 Tomori 86 (CB, UEFA Europa League RTTK): 94.500 → 112.000 (+19%)
+- 📌 Doku 87 (LM, UEFA Champions League RTTK): 98.000 → 122.000 (+24%)
+- 📌 Reuteler 86 (CM, UEFA Women's Champions League RTTK): 26.000 → 29.300 (+13%)
+- 📌 Ginter 86 (CB, UEFA Conference League RTTK): 13.800 → 15.500 (+12%)
+- 📌 Shaqiri 80 (ST, Team of the week): 66.000 → 53.000 (-20%)
+- 📌 Memeti 84 (LM, Team of the week): 14.000 → 15.500 (+11%)
+- 📌 Safonov 84 (GK, Team of the week): 15.800 → 17.800 (+13%)
+- 📌 Damiani 80 (ST, Team of the week): 15.800 → 13.500 (-15%)
+- 📌 Koné-Doherty 80 (LM, Team of the week): 16.800 → 13.500 (-20%)
+- 📌 Mastantuono 80 (CAM, Team of the week): 15.800 → 14.000 (-11%)
+- 📌 Mijnans 80 (ST, Team of the week): 14.000 → 25.300 (+81%)
+- 📌 Paradela 80 (CAM, Team of the week): 39.800 → 34.500 (-13%)
+- 📌 Fernandez-Pardo 85 (ST, Team of the week): 58.500 → 31.800 (-46%)
+Listado amplio: 1197 cartas leídas; candidatas 170, de ellas 134 dentro del precio máximo de confirmar (se muestran 40), de mayor a menor caída:
+- Nkoudou 78 (Rare, LM): 2.400 vs mediana 3.000 (-20%, margen neto 19%)
+- Szoboszlai 86 (Rare, CM): 4.900 vs mediana 6.100 (-20%, margen neto 18%)
+- Hasegawa 88 (Rare, CDM): 10.500 vs mediana 13.000 (-19%, margen neto 18%)
+- Alisson 87 (Rare, GK): 8.500 vs mediana 10.500 (-19%, margen neto 17%)
+- Eric García 85 (Rare, CB): 2.600 vs mediana 3.200 (-19%, margen neto 17%)
+- Martínez 85 (Rare, GK): 2.800 vs mediana 3.450 (-19%, margen neto 17%)
+- Ricardo Carvalho 88 (Base Hero, CB): 86.000 vs mediana 105.500 (-18%, margen neto 16%)
+- Caicedo 86 (Rare, CDM): 5.300 vs mediana 6.500 (-18%, margen neto 16%)
+- Dybala 85 (Rare, ST): 2.500 vs mediana 3.050 (-18%, margen neto 16%)
+- Maignan 87 (Rare, GK): 7.000 vs mediana 8.500 (-18%, margen neto 15%)
+- Berger 87 (Rare, GK): 7.100 vs mediana 8.600 (-17%, margen neto 15%)
+- Capdevila 86 (Base Hero, LB): 64.000 vs mediana 77.250 (-17%, margen neto 15%)
+- Okafor 80 (Team of the week, ST): 29.800 vs mediana 36.000 (-17%, margen neto 15%)
+- Unai Simón 85 (Rare, GK): 2.700 vs mediana 3.250 (-17%, margen neto 14%)
+- Kobel 87 (Rare, GK): 7.200 vs mediana 8.650 (-17%, margen neto 14%)
+- Carnesecchi 86 (Rare, GK): 5.000 vs mediana 6.000 (-17%, margen neto 14%)
+- Guirassy 85 (Rare, ST): 2.500 vs mediana 3.000 (-17%, margen neto 14%)
+- Palmer 85 (Rare, CAM): 2.500 vs mediana 3.000 (-17%, margen neto 14%)
+- Gvardiol 85 (Rare, CB): 2.500 vs mediana 3.000 (-17%, margen neto 14%)
+- Carpenter 85 (Rare, RB): 2.500 vs mediana 3.000 (-17%, margen neto 14%)
+- Noslin 82 (Team of the week, ST): 23.300 vs mediana 27.900 (-16%, margen neto 14%)
+- Pickford 85 (Rare, GK): 2.800 vs mediana 3.350 (-16%, margen neto 14%)
+- Mateo 85 (Rare, ST): 2.800 vs mediana 3.350 (-16%, margen neto 14%)
+- Kelly 86 (Rare, LM): 5.100 vs mediana 6.100 (-16%, margen neto 14%)
+- Hadj Moussa 80 (Team of the week, RM): 36.000 vs mediana 43.050 (-16%, margen neto 14%)
+- Debinha 87 (Rare, ST): 7.000 vs mediana 8.350 (-16%, margen neto 13%)
+- Pau Cubarsí 86 (Rare, CB): 4.900 vs mediana 5.850 (-16%, margen neto 13%)
+- Lorena 85 (Rare, GK): 2.600 vs mediana 3.100 (-16%, margen neto 13%)
+- Baltimore 85 (Rare, LB): 2.600 vs mediana 3.100 (-16%, margen neto 13%)
+- Walsh 85 (Rare, CDM): 2.600 vs mediana 3.100 (-16%, margen neto 13%)
+- Necib 87 (Base Hero, CAM): 26.800 vs mediana 31.900 (-16%, margen neto 13%)
+- Rafael Leão 83 (Rare, ST): 2.100 vs mediana 2.500 (-16%, margen neto 13%)
+- Katoto 86 (Rare, ST): 5.000 vs mediana 5.950 (-16%, margen neto 13%)
+- Marquinhos 87 (Rare, CB): 6.900 vs mediana 8.200 (-16%, margen neto 13%)
+- Rodman 87 (Rare, LM): 6.900 vs mediana 8.200 (-16%, margen neto 13%)
+- Caicedo 85 (Rare, LM): 2.700 vs mediana 3.200 (-16%, margen neto 13%)
+- Nmecha 85 (Rare, CDM): 2.700 vs mediana 3.200 (-16%, margen neto 13%)
+- Le Tissier 85 (Rare, CB): 2.700 vs mediana 3.200 (-16%, margen neto 13%)
+- Fermín 85 (Rare, CM): 2.500 vs mediana 2.950 (-15%, margen neto 12%)
+- Bergkamp 90 (Base Icon, ST): 120.000 vs mediana 141.500 (-15%, margen neto 12%)
+Caída sostenida (4 lecturas bajando, no es trampa): Okafor 80 29.800 (-20%); Doué 86 5.400 (-17%); Bastoni 86 4.200 (-16%); Diogo Jota 86 138.000 (-15%); Formiga 90 772.000 (-15%); Zola 87 102.000 (-14%); Dimarco 86 4.200 (-12%); Kane 90 28.000 (-12%)
+Rebote (bajó ≥15% y se estabiliza): Graham Hansen 90 558.000 (mín 535.000); Emilio Butragueño 91 1.400.000 (mín 1.300.000); David Silva 91 575.000 (mín 544.000); Rooney 90 505.000 (mín 480.000); Müller 92 294.000 (mín 273.000); Sturridge 89 258.000 (mín 241.000); Ibrahimović 92 2.000.000 (mín 1.900.000); Abily 90 199.000 (mín 195.000)
+Más volátiles hoy: Amaiur Sarriegi 80 33.800 (95.3%); Zaccagni 86 18.800 (43.9%); Carmona 77 5.400 (31.1%); Gerso 70 6.500 (30.0%); Claudia Pina 90 1.200.000 (29.7%); Sabitzer 87 409.000 (29.2%)
+Hora fodder: comprar 16, vender 12
+Promos nuevas 7 d: Zaccagni 86 -68%; Claudia Pina 90 -60%; Fernandez-Pardo 85 -55%; Adeyemi 85 -48%; Ødegaard 88 -48%; Baines 85 -39%
+CONFIRMADAS EN LA PÁGINA DE LA CARTA (10:48; 0 de 120 candidatas, precio ≤ 150.000):
+(ninguna candidata dentro del precio máximo)

@@ -1,0 +1,335 @@
+#FB FutureStars2 Promo
+Mainoo|CDM|89|0|210000
+Rayan|ST|90|0|554000
+Hato|CB|85|0|34500
+Pubill|CB|89|0|420000
+Brunner|ST|88|0|35300
+Brown|LB|87|0|97500
+Thompson|RB|87|0|33000
+Scott|CM|86|0|36500
+Mastantuono|CAM|88|0|55500
+Alajbegović|ST|86|0|15000
+Tresoldi|ST|86|0|14500
+Jeltsch|CB|85|0|12500
+Kanjinga|ST|85|0|14500
+Dro Fernández|CM|85|0|15300
+Peio Canales|CM|85|0|12800
+#FB RoadToTheKnockout1 Promo
+Dembélé|ST|91|0|2800000
+Chawinga|ST|90|0|600000
+Pedri|CM|91|0|1900000
+Lammens|GK|86|0|84500
+Hasegawa|CDM|89|0|42300
+Aitana Bonmatí|CM|91|0|402000
+Marcos Llorente|RB|88|0|264000
+Bellingham|ST|91|0|1200000
+Gravenberch|CDM|88|0|101000
+Díaz|ST|90|0|330000
+Lukaku|ST|87|0|25000
+Karchaoui|CDM|88|0|140000
+Rafael Leão|ST|87|0|72000
+Tomori|CB|86|0|112000
+Thompson|LM|88|0|43000
+Andreia Jacinto|CDM|86|0|15300
+Doku|LM|87|0|122000
+Bastoni|CB|88|0|96000
+Camara|CDM|85|0|14000
+Soulé|ST|85|0|20500
+Diogo Travassos|LB|85|0|19800
+Francisco Conceição|ST|87|0|49300
+De Cuyper|LB|86|0|34500
+Gabri Veiga|CM|85|0|15000
+Weah|RB|85|0|30000
+Reuteler|CM|86|0|29300
+Taha|ST|85|0|13800
+Zambo Anguissa|CM|86|0|14000
+Ginter|CB|86|0|15500
+Romero|CB|85|0|19000
+#FB TOTW1 IF
+Dumornay|ST|89|0|726000
+Álvaro Carreras|CB|83|0|342000
+Lamine Yamal|RM|91|0|301000
+Thuram|ST|86|0|13500
+Nmecha|CDM|86|0|15800
+David Raya|GK|89|0|44500
+Shaqiri|ST|80|0|53000
+Brugts|LB|85|0|36500
+Stoica|ST|80|0|22500
+Memeti|LM|84|0|15500
+Tiago Santos|RB|80|0|16500
+Safonov|GK|84|0|17800
+Orban|ST|80|0|17300
+Engelhardt|CDM|80|0|18800
+Gabriel Martinelli|LM|82|0|13500
+Bronze|CB|86|0|13300
+Damiani|ST|80|0|13500
+Koné-Doherty|LM|80|0|13500
+Amanda Gutierres|ST|83|0|15000
+Mastantuono|CAM|80|0|14000
+Mijnans|ST|80|0|25300
+Paradela|CAM|80|0|34500
+Dunk|CB|80|0|16500
+#FB TOTW14 IF
+Claudia Pina|ST|90|0|1200000
+Fernandez-Pardo|ST|85|0|33800
+Ødegaard|CAM|88|0|95000
+Zaccagni|LM|86|0|18800
+Adeyemi|ST|85|0|88500
+Zalazar|CAM|85|0|13000
+Jackson|ST|84|0|12800
+Olsson|ST|85|0|13000
+Hegerberg|ST|86|0|13500
+Moore|ST|82|0|12500
+Hložek|ST|82|0|13000
+Onyeka|ST|82|0|13000
+Harres|ST|82|0|13000
+Cance|ST|82|0|13300
+van Bergen|ST|82|0|13300
+Ratkov|ST|82|0|12500
+Nagida|LB|82|0|13300
+Škriniar|CB|84|0|14000
+Fernández|ST|82|0|13300
+Pepi|ST|83|0|13000
+Chair|CAM|82|0|13300
+Lefter|GK|82|0|13300
+Monterisi|CB|82|0|13300
+#FB TOTW5 IF
+Patri Guijarro|CM|89|0|225000
+Beerensteyn|ST|84|0|43000
+Russo|ST|89|0|24300
+Nkunku|ST|82|0|16800
+Thauvin|ST|84|0|14500
+Acheampong|ST|80|0|17000
+Noslin|ST|82|0|23300
+Dahl|LB|80|0|20500
+Isco|CAM|84|0|17000
+Rente|CB|80|0|16500
+Watkins|ST|84|0|16000
+Chérif|ST|80|0|15800
+Holse|CAM|80|0|14300
+Anderson|CDM|85|0|17800
+Kössler|ST|81|0|15000
+Cambiaghi|CAM|80|0|14500
+Charles|GK|80|0|15000
+Romero|CB|84|0|16800
+Campaz|CAM|80|0|17800
+Henderson|CM|80|0|20500
+Ba Loua|LM|80|0|14300
+André Henrique|ST|80|0|13800
+Reynolds|RB|80|0|15000
+#FB TOTW6 IF
+Díaz|ST|89|0|24000
+James|ST|86|0|37000
+Griezmann|ST|85|0|18300
+Diomande|LM|85|0|193000
+Bowen|ST|84|0|14300
+Pedro Neto|LM|83|0|112000
+Oyarzabal|ST|85|0|14800
+Pablo Rodríguez|ST|80|0|20500
+Javi Rodríguez|CB|82|0|15800
+Maza|CAM|82|0|16300
+Bremer|ST|82|0|16000
+Nygren|ST|80|0|18500
+Cecilia Marcos|LB|80|0|14500
+Raimondo|ST|80|0|15500
+Mendy|ST|80|0|15800
+Sinayoko|ST|80|0|13300
+Oosting|CM|80|0|16800
+Provstgaard|CB|80|0|39000
+Diakité|ST|80|0|15000
+Dønnum|LM|80|0|15300
+Arous|CB|80|0|15300
+Gómez|CM|80|0|15500
+Stanković|GK|80|0|18300
+#FB TOTW7 IF
+Mbappé|ST|92|0|3400000
+Stanway|CDM|87|0|35800
+Bühl|LM|89|0|21000
+Kramarić|ST|83|0|16300
+Osimhen|ST|86|0|16000
+Gabriel|CB|90|0|84000
+Milinković-Savić|ST|85|0|15000
+Muslera|GK|80|0|16000
+Mohya|ST|80|0|17300
+Tel|ST|80|0|31000
+Kone|ST|80|0|14000
+Vanat|ST|80|0|14500
+Jackson|ST|81|0|14000
+Balerdi|CB|83|0|21000
+Douvikas|ST|80|0|13800
+Hill|CB|80|0|16300
+Lonebu|ST|80|0|15800
+Dudek|CB|83|0|14300
+Vangsgaard|ST|82|0|14500
+Szymański|CAM|80|0|18000
+Berenguer|CAM|81|0|15000
+João Guilherme|LM|80|0|14300
+Flint|ST|80|0|14000
+#FB TOTW8 IF
+Rodman|LM|88|0|18800
+Carrasco|ST|84|0|15300
+Kerolin Nicoli|ST|86|0|13800
+Unai Simón|GK|86|0|14800
+Weghorst|ST|82|0|19500
+Fermín|CAM|86|0|16800
+Altunkulak|ST|80|0|16500
+Rogers|CM|85|0|22800
+Collins|ST|80|0|15800
+Nowak|ST|80|0|16500
+Diego Moreira|LM|81|0|19800
+Ayari|CM|81|0|18500
+Abada|LM|80|0|17800
+Nusa|LM|80|0|27500
+Di Lollo|CB|80|0|38800
+Demirović|ST|82|0|17800
+Pelova|CM|82|0|17800
+van Hecke|CB|83|0|24300
+Ballet|LB|80|0|15800
+Pedersen|LB|80|0|16000
+Yassine|LM|80|0|37500
+Borja Sainz|LM|80|0|15000
+Mbangula|LM|80|0|13800
+#FB UltimateScream Promo
+Raphinha|ST|90|0|3700000
+Cristiano Ronaldo|ST|89|0|1400000
+Zola|ST|89|0|660000
+Salma Paralluelo|ST|88|0|654000
+Stam|CB|88|0|866000
+Mandžukić|ST|87|0|286000
+Scott|CDM|87|0|1500
+Palmer|CAM|87|0|150000
+Lukeba|CB|85|0|17500
+Çalhanoğlu|CM|86|0|16300
+Le Fée|CM|86|0|550
+Alonso|CB|85|0|13300
+Szoboszlai|CM|88|0|330000
+El Mala|ST|85|0|300
+Tolisso|CM|86|0|14800
+Flint|CB|85|0|16000
+Verón|CM|87|0|900
+Vobian|CAM|86|0|13500
+Fabinho|CB|87|0|30000
+Kondogbia|CDM|86|0|27500
+Chong|CAM|85|0|13300
+Tverskov|CDM|83|0|50
+#FB UltimateScream2 Promo
+Ginola|ST|90|0|2200000
+Kvaratskhelia|ST|89|0|510000
+Messi|ST|90|0|935000
+Valverde|RB|88|0|698000
+Laudehr|CM|89|0|111000
+McTominay|CDM|88|0|80000
+Amoura|ST|85|0|13000
+Olise|CAM|91|0|390000
+Quaresma|LM|87|0|205000
+Jónsdóttir|ST|86|0|14000
+Ryerson|LB|86|0|23300
+Matheus Cunha|ST|87|0|43000
+Perišić|LW|86|0|13000
+Crnogorčević|RB|85|0|14500
+Laura Pérez|ST|85|0|13300
+Garner|CDM|86|0|40500
+Ciss|CB|85|0|13800
+#FW
+84|Lewandowski|ST|700
+84|Dallmann|CAM|700
+84|Matheus Cunha|ST|700
+84|Vicky López|ST|750
+84|Renard|CB|800
+84|Rolfö|LB|850
+84|Laporte|CB|950
+84|Gilles|CB|950
+84|Nico Paz|ST|950
+84|Zubimendi|CM|950
+85|Carpenter|RB|2000
+85|Cascarino|RM|2000
+85|Tielemans|CM|2000
+85|Walsh|CDM|2300
+85|Barcola|LM|2400
+85|Ekitiké|ST|2400
+85|Tonali|CM|2400
+85|Guéhi|CB|2500
+85|Cata Coll|GK|2500
+85|Guirassy|ST|2500
+86|Joan García|GK|2600
+86|McTominay|CM|4800
+86|McCabe|LB|4800
+86|Bruno Guimarães|CM|4900
+86|Pau Cubarsí|CB|4900
+86|Dimarco|LB|4900
+86|Carnesecchi|GK|5000
+86|Szoboszlai|CM|5000
+86|Fabián Ruiz|CM|5100
+86|Katoto|ST|5100
+87|Hemp|LM|6400
+87|Lavelle|ST|6400
+87|Rodman|LM|6900
+87|Marquinhos|CB|6900
+87|Debinha|ST|7000
+87|Miedema|ST|7000
+87|Maignan|GK|7000
+87|Karchaoui|CDM|7000
+87|Musiala|CAM|7000
+87|Harder|ST|7000
+88|Hasegawa|CDM|10500
+88|Banda|ST|11500
+88|João Neves|CM|11800
+88|Kimmich|CDM|11800
+88|Díaz|ST|12000
+88|Rice|CDM|12000
+88|Mapi León|CB|12300
+88|David Raya|GK|12300
+88|Russo|ST|12300
+88|Bühl|LM|12300
+89|Pajor|ST|18300
+89|Bruno Fernandes|CAM|18300
+89|Gabriel|CB|18500
+89|Chawinga|LM|18500
+89|Kvaratskhelia|LM|19000
+89|Donnarumma|GK|19000
+89|Messi|ST|19000
+89|Mariona|CM|19000
+89|Pacho|CB|21000
+89|Graham Hansen|RM|22500
+90|Shaw|ST|24500
+90|Aitana Bonmatí|CM|25000
+90|Olise|CAM|25000
+90|Pedri|CM|25000
+90|Vitinha|CM|25800
+90|Rodri|CDM|25800
+90|Kane|ST|28000
+90|Bellingham|ST|29000
+90|Courtois|GK|33500
+90|Lamine Yamal|RM|35000
+91|Haaland|ST|39500
+91|Alexia Putellas|ST|119000
+#POP
+Adeyemi|85|ST|0|85000
+Claudia Pina|90|ST|0|1300000
+Fernandez-Pardo|85|ST|0|31800
+Ødegaard|88|CAM|0|97000
+Moore|82|ST|0|13300
+Álvaro Carreras|89|CB|0|682000
+Olsson|85|ST|0|13300
+Estêvão|90|ST|0|485000
+Zaccagni|86|LM|0|18000
+Jackson|84|ST|0|13800
+van Bergen|82|ST|0|13300
+Dembélé|90|ST|0|670000
+Okocha|89|ST|0|1000
+Karchaoui|88|CDM|0|140000
+Alvarez|89|ST|0|105200
+Zalazar|85|CAM|0|13300
+Mbappé|91|ST|0|1600000
+Salah|90|ST|0|296000
+Vini Jr.|91|ST|0|1700000
+Lampard|88|CM|0|750
+de Jong|91|CM|0|393000
+Nasri|89|CAM|0|1000
+Lescano|77|CM|0|279000
+Graham Hansen|91|ST|0|560000
+Onyeka|82|ST|0|13300
+Škriniar|84|CB|0|14000
+Claudia Pina|91|ST|0|2800000
+Fernández|89|CM|0|209000
+Thierry Correia|86|LB|0|64000
